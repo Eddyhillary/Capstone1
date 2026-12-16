@@ -1,0 +1,266 @@
+/* CONTACT SECTION */
+
+.contact-section {
+  padding: 20px 0;
+}
+
+/* HEADING */
+
+.contact-heading {
+  text-align: left;
+  max-width: 650px;
+  margin: 0 0 45px;
+}
+
+.contact-heading span {
+  color: #1677f2;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.contact-heading h2 {
+  color: #0b1b3a;
+  font-size: 32px;
+  margin: 12px 0;
+}
+
+.contact-heading p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* MAIN CONTAINER */
+
+.contact-container {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 25px;
+  background: #fff;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+  background: linear-gradient(145deg, #0b1b3a, #1677f2);
+  color: #fff;
+  padding: 40px 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-info h3 {
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.contact-intro {
+  color: #dce8ff;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.contact-item > i {
+  width: 45px;
+  height: 45px;
+  background: rgba(255, 255, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-size: 23px;
+}
+
+.contact-item h4 {
+  font-size: 14px;
+  margin-bottom: 5px;
+}
+
+.contact-item a,
+.contact-item p {
+  color: #dce8ff;
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.contact-item a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+
+/* WHATSAPP BUTTON */
+
+.contact-whatsapp {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+  padding: 13px 18px;
+  background: #fff;
+  color: #0b1b3a;
+  border-radius: 7px;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-whatsapp i {
+  font-size: 20px;
+  color: #25d366;
+}
+
+.contact-whatsapp:hover {
+  transform: translateY(-3px);
+}
+
+/* DECORATION */
+
+.contact-decoration {
+  margin-top: 45px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.contact-decoration i {
+  font-size: 35px;
+}
+
+.contact-decoration span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* CONTACT FORM */
+
+.contact-form-box {
+  padding: 40px 35px;
+}
+
+.contact-form-box h3 {
+  color: #0b1b3a;
+  font-size: 23px;
+  margin-bottom: 8px;
+}
+
+.contact-form-box > p {
+  color: #888;
+  font-size: 13px;
+  margin-bottom: 25px;
+}
+
+.contact-input-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.contact-input {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 18px;
+}
+
+.contact-input label {
+  color: #0b1b3a;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.contact-input input,
+.contact-input textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce3ed;
+  border-radius: 7px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  background: #f8faff;
+  transition: 0.3s;
+}
+
+.contact-input textarea {
+  resize: vertical;
+}
+
+.contact-input input:focus,
+.contact-input textarea:focus {
+  border-color: #1677f2;
+  background: #fff;
+}
+
+/* SUBMIT BUTTON */
+
+.contact-submit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 7px;
+  background: #1677f2;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-submit:hover {
+  background: #0b1b3a;
+}
+
+.contact-submit i {
+  font-size: 18px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+  .contact-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-section {
+    padding: 45px 0;
+  }
+
+  .contact-heading h2 {
+    font-size: 24px;
+  }
+
+  .contact-info,
+  .contact-form-box {
+    padding: 30px 20px;
+  }
+
+  .contact-input-group {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}

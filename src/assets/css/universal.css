@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+:root {
+  --white: #fff;
+  --light-bg: #f1f7ff;
+  --soft-bue: #dcebff;
+  --about-tag-color: #e4f1ff;
+  --primary-blue: #1677f2;
+  --navy-blue: #0b1b3a;
+}
+
+::placeholder {
+  color: #999;
+  font-size: 15px;
+  padding: 15px 10px;
+  font-family: Arial, sans-serif;
+  opacity: 0.8;
+  word-spacing: 1px;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button a {
+  cursor: pointer;
+}
+
+button {
+  border: none;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+}
+
+section {
+  scroll-margin-top: 120px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+img {
+  width: 100%;
+  display: block;
+}
+
+.container {
+  width: 93%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+#view-all {
+  color: #1677f2;
+  font-weight: 600;
+  font-size: 15px;
+  cursor: pointer;
+}

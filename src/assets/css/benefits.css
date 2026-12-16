@@ -1,0 +1,70 @@
+/* BENEFITS SECTION */
+.benefits {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.benefit {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  border-radius: 4px;
+  background: var(--light-bg);
+  padding: 15px;
+  transition: 0.3s ease;
+}
+
+.benefit:hover {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--primary-blue);
+  transform: scale(1.05);
+}
+
+.benefit:last-child {
+  border-right: none;
+}
+.benefit i {
+  font-size: 28px;
+  color: #1677f2;
+}
+
+.benefit h4 {
+  font-size: 12px;
+}
+
+.benefit p {
+  color: #888;
+  font-size: 11px;
+}
+
+/* TABLET */
+@media (max-width: 1000px) {
+  .benefits {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* MOBILE */
+@media (max-width: 700px) {
+  .benefits {
+    gap: 10px;
+  }
+
+  .benefit {
+    gap: 8px;
+    padding: 13px 15px;
+  }
+
+  .benefit h4 {
+    font-size: 11px;
+  }
+
+  .benefit i {
+    font-size: 24px;
+  }
+
+  .benefit p {
+    font-size: 10px;
+  }
+}

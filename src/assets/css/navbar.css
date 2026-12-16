@@ -1,0 +1,26 @@
+.nav {
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  font-size: 14px;
+  border-top: 1px solid #eee;
+  font-weight: 600;
+  transition: 0.3s;
+}
+.nav a:hover {
+  color: var(--primary-blue);
+}
+
+@media (max-width: 768px) {
+  .nav {
+    display: none;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+   .nav.active {
+    display: flex;
+  }
+}
